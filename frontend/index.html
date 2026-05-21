@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>Linux Web Monitor</title>
+  </head>
+
+  <body>
+    <div class="dashboard">
+
+      <header class="header">
+        <div class="header-title">
+          <h1>Linux System Monitor</h1>
+          <p>
+            Realtime monitoring dashboard for CPU,
+            memory, network and processes
+          </p>
+        </div>
+
+        <div class="status-badge">
+          ● LIVE
+        </div>
+      </header>
+
+      <section class="cards">
+
+        <div class="card">
+          <h2>CPU Usage</h2>
+
+          <div
+            id="cpu-value"
+            class="metric-value"
+          >
+            Loading...
+          </div>
+
+          <div class="metric-subtitle">
+            Total processor load
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Memory</h2>
+
+          <div
+            id="memory-value"
+            class="metric-value"
+          >
+            Loading...
+          </div>
+
+          <div class="metric-subtitle">
+            RAM consumption
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Network</h2>
+
+          <div
+            id="network-value"
+            class="metric-value"
+          >
+            Loading...
+          </div>
+
+          <div class="metric-subtitle">
+            RX / TX throughput
+          </div>
+        </div>
+
+      </section>
+
+      <section class="main-grid">
+
+        <div class="chart-panel">
+
+          <div class="chart-header">
+            <h2>CPU Activity</h2>
+          </div>
+
+          <div class="chart-container">
+            <canvas id="cpuChart"></canvas>
+          </div>
+
+        </div>
+
+        <div class="process-panel">
+
+          <h2>Processes</h2>
+
+          <div class="table-wrapper">
+
+            <table class="table">
+
+              <thead>
+                <tr>
+                  <th>PID</th>
+                  <th>Name</th>
+                </tr>
+              </thead>
+
+              <tbody id="process-table"></tbody>
+
+            </table>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <footer class="footer">
+        Linux Web Monitor • Ubuntu 22.04 • C++20 + TypeScript
+      </footer>
+
+    </div>
+
+    <script
+      type="module"
+      src="/src/main.ts"
+    ></script>
+  </body>
+</html>
