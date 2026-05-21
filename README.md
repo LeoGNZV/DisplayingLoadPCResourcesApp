@@ -67,7 +67,7 @@ npm install
 npm run dev
 ```
 После запуска откройте в браузере: ```http://localhost:5173```
-
+```
 ├── backend/                 # Бэкенд на C++
 │   ├── include/            # Заголовочные файлы
 │   ├── src/                # Исходные файлы
@@ -78,3 +78,4 @@ npm run dev
 │   ├── package.json        # Зависимости
 │   └── vite.config.ts      # Конфигурация Vite
 └── README.md
+```
